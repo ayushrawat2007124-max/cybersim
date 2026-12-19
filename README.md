@@ -3,6 +3,8 @@
 CyberSim is an educational, browser-based cybersecurity simulator that turns security theory into an interactive experience. Players can defend a network with a limited security budget, attack a hidden and progressively hardened target, or use the built-in reference guide to study attacks and countermeasures.
 
 The project models **14 cyber attacks**, **16 security controls**, the **CIA triad**, **defence in depth**, and the trade-off between security cost and risk. It runs directly in a modern browser from a single HTML file with no backend, framework, database, or installation required.
+https://ayushrawat2007124-max.github.io/cybersim/
+
 
 ## Features
 
